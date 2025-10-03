@@ -1,0 +1,22 @@
+{
+  "service": {
+    "name": "service-name",
+    "version": "1.4.2"
+  },
+  "environment": "prod",
+  "log": {
+    "level": "info",
+    "drop_below_info_in_prod": true
+  },
+  "redaction": {
+    "keys": [
+      "password",
+      "token",
+      "authorization",
+      "credit_card"
+    ]
+  },
+  "context": {
+    "inject_env_metadata": true
+  }
+}
